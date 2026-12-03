@@ -1,0 +1,14 @@
+node_modules/
+backend/.env
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+*.log
+.DS_Store
+user_config.json
+.ipynb_checkpoints/
+WESAD/
+*.zip
+.venv/
+venv/
+*.pdf
